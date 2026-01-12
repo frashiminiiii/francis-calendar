@@ -1,0 +1,57 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #fff;
+}
+
+.calendar-wrapper {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.small-cal {
+  width: 120px;
+  margin: 0 20px;
+}
+
+.calendar {
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+}
+
+.week {
+  display: flex;
+  margin-bottom: 8px;
+}
+
+.week div {
+  width: 60px;
+  height: 40px;
+  border: 2px solid #333;
+  margin: 4px;
+  line-height: 40px;
+  font-weight: bold;
+}
+
+.days div {
+  height: 35px;
+}
+
+.sun {
+  background-color: #5b9bd5;
+  color: #000;
+}
+
+.sat {
+  background-color: #a9d18e;
+}
+
+.empty {
+  background-color: #eaeaea;
+  border: none;
+}
